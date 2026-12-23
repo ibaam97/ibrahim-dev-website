@@ -1,26 +1,69 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --page: #ffffff;
+  --ink: #17110f;
+  --soft: #625a57;
+  --rule: #ddd8d6;
+  --accent: #c8321f;
+  --hero-bg: #c8321f;
+  --hero-shade: #8f2012;
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
+/* Dark follows the system setting. --hero-bg is only ever a background:
+   #A32617 fails contrast as text on the dark page. */
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --page: #141110;
+    --ink: #f5f1ef;
+    --soft: #b3aaa6;
+    --rule: #3a3331;
+    --accent: #f0624d;
+    --hero-bg: #a32617;
+    --hero-shade: #741709;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@theme inline {
+  --color-page: var(--page);
+  --color-ink: var(--ink);
+  --color-soft: var(--soft);
+  --color-rule: var(--rule);
+  --color-accent: var(--accent);
+  --color-hero: var(--hero-bg);
+  --font-sans: var(--font-body), system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    color-scheme: light dark;
+  }
+
+  body {
+    background: var(--page);
+    color: var(--ink);
+    font-size: 17px;
+    line-height: 1.55;
+  }
+
+  a {
+    color: var(--accent);
+  }
+
+  a:hover {
+    color: var(--ink);
+  }
+
+  a:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+  }
 }

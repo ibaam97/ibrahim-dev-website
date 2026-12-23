@@ -1,9 +1,10 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
-  cacheComponents: true,
-  partialPrefetching: true,
+  // Plain static files in ./out: nothing to run on a server.
+  output: "export",
+  // The static export has no image optimiser; images are served as they are.
+  images: { unoptimized: true },
   reactCompiler: true,
   turbopack: {
     rules: {
