@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Built in the fret repo and copied here.
+    "public/fret-room.js",
   ]),
 ]);
 

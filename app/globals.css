@@ -60,7 +60,23 @@
   }
 }
 
+/* Fret's hint appears once, a moment after the page loads. */
+.fret-hint {
+  animation: fret-hint 400ms ease-out 2s both;
+}
+
+@keyframes fret-hint {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .fret-hint {
+    animation: none;
+  }
+
   *,
   *::before,
   *::after {

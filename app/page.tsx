@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { ContactLinks } from "@/components/contact-links";
 import { DiagnosisSteps } from "@/components/diagnosis-steps";
+import { FretModal } from "@/components/fret-modal";
 import { HeroArt } from "@/components/hero-art";
 import { education, experience, name, projects, tagline, type Entry, type Project } from "./content";
 
@@ -84,7 +85,9 @@ export default function Home() {
             <ContactLinks />
           </div>
           <div className="min-w-0 flex-[1_1_440px]">
-            <HeroArt />
+            <FretModal>
+              <HeroArt />
+            </FretModal>
           </div>
         </div>
       </header>

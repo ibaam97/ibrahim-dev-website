@@ -45,6 +45,32 @@ export const projects: Project[] = [
   },
 ];
 
+// The creature in the hero. Numbers here come from Fret's learner: 1 - 0.5 * 0.55^n.
+export const fret = {
+  hint: "Teach me a riff?",
+  title: "Meet Fret",
+  lead: "A small creature learning guitar. Play him a riff and he tries to play it back. He fumbles at first and gets better the more you show him.",
+  howToPlay: "Tap the strings, drag across them to strum, or use 1–6 and Q–Y on a keyboard.",
+  points: [
+    {
+      title: "He learns moves, not songs",
+      detail: "A move is one note followed by another. Practice on one riff helps any riff that shares its moves.",
+    },
+    {
+      title: "Practice pays off, then levels out",
+      detail: "A new move is a coin flip. After two hearings he gets it right 85% of the time, after five 97%.",
+    },
+    {
+      title: "Nothing he can play sounds wrong",
+      detail: "Every note is from E minor pentatonic, two on each string.",
+    },
+    {
+      title: "Just counting, for now",
+      detail: "There's no AI model yet, and what he learns stays in your browser. Next, he learns from everyone who plays him.",
+    },
+  ],
+};
+
 export const diagnosisSteps = [
   { title: "Driver describes the fault", detail: "In their own words." },
   { title: "Claude asks follow-ups", detail: "To narrow down the cause." },

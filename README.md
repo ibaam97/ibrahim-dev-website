@@ -18,7 +18,10 @@ npm run lint
 ## Edit it
 
 - Words, links, projects, experience: `app/content.ts`
-- Hero picture: `app/hero-fret.svg` (inlined so its colours follow the theme)
+- Hero picture: `app/hero-fret.svg` (inlined so its colours follow the theme). Clicking it opens a
+  dialog with Fret, playable; its words are in `app/content.ts`
+- Fret himself: `public/fret-room.js` is the build of the fret repo. Run `npm run build` there and
+  copy `packages/widget/dist/fret-room.js` over it
 - Colours and dark mode: CSS variables at the top of `app/globals.css`
 - Project screenshot: put the file in `public/` and add `image: { src, alt }` to the project in `app/content.ts`
 
