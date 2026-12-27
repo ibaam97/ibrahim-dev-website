@@ -71,7 +71,7 @@ export function FretModal({ children }: { children: React.ReactNode }) {
             {open &&
               createElement(
                 "fret-room",
-                { className: "mx-auto block max-w-[max(340px,calc((100dvh-540px)*1.14))] [--fret-font:var(--font-body)] [--fret-shade:var(--hero-shade)] [--fret-wall:var(--hero-bg)]" },
+                { api: fret.api, className: "mx-auto block max-w-[max(340px,calc((100dvh-540px)*1.14))] [--fret-font:var(--font-body)] [--fret-shade:var(--hero-shade)] [--fret-wall:var(--hero-bg)]" },
                 <div className="aspect-[570/500] w-full" />,
               )}
           </div>

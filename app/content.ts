@@ -47,6 +47,7 @@ export const projects: Project[] = [
 
 // The creature in the hero. Numbers here come from Fret's learner: 1 - 0.5 * 0.55^n.
 export const fret = {
+  api: "https://fret-worker.ibrahimayodeji.workers.dev",
   hint: "Teach me a riff?",
   title: "Meet Fret",
   lead: "A small creature learning guitar. Play him a riff and he tries to play it back. He fumbles at first and gets better the more you show him.",
@@ -65,8 +66,8 @@ export const fret = {
       detail: "Every note is from E minor pentatonic, two on each string.",
     },
     {
-      title: "Just counting, for now",
-      detail: "There's no AI model yet, and what he learns stays in your browser. Next, he learns from everyone who plays him.",
+      title: "Everyone teaches him",
+      detail: "The notes and rhythm of your riffs go into a memory shared by every visitor. He practises each night, and slowly forgets what nobody plays.",
     },
   ],
 };
