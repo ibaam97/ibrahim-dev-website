@@ -69,6 +69,10 @@ export const fret = {
       title: "Everyone teaches him",
       detail: "The notes and rhythm of your riffs go into a memory shared by every visitor. He practises each night, and slowly forgets what nobody plays.",
     },
+    {
+      title: "Claude writes his tunes",
+      detail: "It answers a riff he gets right with one of its own, and each night it picks what he practises. How well he plays is still plain counting, not AI.",
+    },
   ],
 };
 
