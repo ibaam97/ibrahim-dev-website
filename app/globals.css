@@ -72,7 +72,64 @@
   }
 }
 
+/* The hero plays the way Fret does in his own component: same strum, blink and notes. */
+.hero-arm {
+  transform-box: fill-box;
+  transform-origin: 100% 0;
+  animation: hero-strum 2s ease-out infinite;
+}
+
+.hero-pupils {
+  animation: hero-look 4s ease-out infinite;
+}
+
+.hero-eyes {
+  transform-origin: 320px 280px;
+  animation: hero-blink 5s infinite;
+}
+
+.hero-music {
+  animation: hero-float 1.2s ease-in-out infinite alternate;
+}
+
+/* He rests while the real Fret is open in front of him. */
+body:has(dialog[open]) :is(.hero-arm, .hero-pupils, .hero-eyes, .hero-music) {
+  animation-play-state: paused;
+}
+
+/* Five strums a bar at 120 beats a minute, 180 ms each. */
+@keyframes hero-strum {
+  0%, 9%, 25%, 34%, 50%, 59%, 62.5%, 71.5%, 75%, 84%, 100% { transform: rotate(0deg); }
+  4.5%, 29.5%, 54.5%, 67%, 79.5% { transform: rotate(9deg); }
+}
+
+/* His eyes jump to each note as he strums it. */
+@keyframes hero-look {
+  0%, 12.5% { transform: translate(-3px, 5px); }
+  15.5%, 25% { transform: translate(9px, 4px); }
+  28%, 37.5% { transform: translate(-3px, 3px); }
+  40.5%, 50% { transform: translate(9px, 3px); }
+  53%, 62.5% { transform: translate(-3px, 1px); }
+  65.5%, 75% { transform: translate(9px, 3px); }
+  78%, 87.5% { transform: translate(-3px, 4px); }
+  90.5%, 97% { transform: translate(9px, 5px); }
+  100% { transform: translate(-3px, 5px); }
+}
+
+@keyframes hero-blink {
+  0%, 96%, 100% { transform: scaleY(1); }
+  98% { transform: scaleY(0.1); }
+}
+
+@keyframes hero-float {
+  to { transform: translateY(-10px); }
+}
+
 @media (prefers-reduced-motion: reduce) {
+  .hero-arm,
+  .hero-pupils,
+  .hero-eyes,
+  .hero-music,
   .fret-hint {
     animation: none;
   }
