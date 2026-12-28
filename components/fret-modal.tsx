@@ -51,9 +51,10 @@ export function FretModal({ children }: { children: React.ReactNode }) {
         aria-labelledby="fret-title"
         onClose={() => setOpen(false)}
         onClick={(event) => event.target === dialog.current && dialog.current.close()}
-        className="m-auto max-h-[calc(100dvh-32px)] w-[min(1120px,calc(100vw-32px))] overflow-y-auto rounded-[28px] bg-hero p-[clamp(20px,4vw,48px)] text-white backdrop:bg-black/60"
+        className="m-auto max-h-[calc(100dvh-32px)] w-[min(1120px,calc(100vw-32px))] scroll-pt-24 overflow-y-auto rounded-[28px] bg-hero px-(--pad) pb-(--pad) text-white [--pad:clamp(20px,4vw,48px)] backdrop:bg-black/60"
       >
-        <div className="mb-6 flex items-start justify-between gap-4">
+        {/* Stays put while the rest scrolls, so Close is always in reach. */}
+        <div className="sticky top-[calc(16px-var(--pad))] z-10 -mx-(--pad) mb-2 flex items-start justify-between gap-4 bg-hero px-(--pad) pt-(--pad) pb-4">
           <h2 id="fret-title" className="text-[clamp(2rem,4vw,3rem)] leading-none font-bold tracking-[-0.03em]">
             {fret.title}
           </h2>
