@@ -43,7 +43,7 @@ export const projects: Project[] = [
       caption:
         "A real answer, with the wait sped up, then its trace in LangSmith. The car manual is a fictional sample. No sound.",
       description:
-        "The video opens a Toyota Corolla in CarIQ Lite and starts a chat. The question “What does this light mean?” is typed and a dashboard photo is attached. The answer says it is the amber engine management light, that the car can be driven with caution, and to book a garage, with 82% confidence. It cites page 4 of the sample manual, and the passage is opened. The video then shows the same answer in LangSmith, scrolling through the agent’s steps and opening the manual search and the safety judge.",
+        "The video opens a Toyota Corolla in CarIQ Lite and starts a chat. The question “What does this light mean?” is typed and a dashboard photo is attached. The answer says it is the amber engine management light, that the car can be driven with caution, and to book a garage, with 80% confidence. It cites pages 4 and 15 of the sample manual, and the page 4 passage is opened. The video then shows the same answer in LangSmith, scrolling through the agent’s steps and opening the manual search and the safety judge.",
     },
   },
   {
