@@ -3,6 +3,7 @@ import { ContactLinks } from "@/components/contact-links";
 import { DiagnosisSteps } from "@/components/diagnosis-steps";
 import { FretModal } from "@/components/fret-modal";
 import { HeroArt } from "@/components/hero-art";
+import { ProjectVideo } from "@/components/project-video";
 import { education, experience, name, projects, tagline, type Entry, type Project } from "./content";
 
 const gutter = "px-[clamp(20px,5vw,64px)]";
@@ -43,6 +44,7 @@ function ProjectRow({ project, children }: { project: Project; children?: React.
           />
         )}
       </div>
+      {project.video && <ProjectVideo name={project.name} video={project.video} />}
       {children}
     </article>
   );

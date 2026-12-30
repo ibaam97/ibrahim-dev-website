@@ -19,6 +19,8 @@ export type Project = {
   repo: string;
   /** Optional screenshot in /public. Adding one is a one-line change. */
   image?: { src: string; alt: string };
+  /** Optional silent demo, with its files in /public. The description is read out by screen readers. */
+  video?: { src: string; poster: string; caption: string; description: string };
 };
 
 export const projects: Project[] = [
@@ -35,6 +37,14 @@ export const projects: Project[] = [
     detail: "Runs on AWS, with the infrastructure written in Terraform.",
     tech: "Bedrock, React, Terraform, ECS Fargate",
     repo: "github.com/ibaam97/cariq-lite",
+    video: {
+      src: "/cariq-lite-demo.mp4",
+      poster: "/cariq-lite-demo.jpg",
+      caption:
+        "A real answer, with the wait sped up, then its trace in LangSmith. The car manual is a fictional sample. No sound.",
+      description:
+        "The video opens a Toyota Corolla in CarIQ Lite and starts a chat. The question “What does this light mean?” is typed and a dashboard photo is attached. The answer says it is the amber engine management light, that the car can be driven with caution, and to book a garage, with 82% confidence. It cites page 4 of the sample manual, and the passage is opened. The video then shows the same answer in LangSmith, scrolling through the agent’s steps and opening the manual search and the safety judge.",
+    },
   },
   {
     name: "Guitar Tuner",

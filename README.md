@@ -24,6 +24,7 @@ npm run lint
   copy `packages/widget/dist/fret-room.js` over it. The memory every visitor shares is that repo's
   Cloudflare Worker, at the `api` address in `app/content.ts`
 - Colours and dark mode: CSS variables at the top of `app/globals.css`
+- Project video: put the MP4 and a poster image in `public/` and add `video` to the project in `app/content.ts`
 - Project screenshot: put the file in `public/` and add `image: { src, alt }` to the project in `app/content.ts`
 
 ## Deploy
