@@ -43,8 +43,9 @@ function ProjectRow({ project, children }: { project: Project; children?: React.
             className="mx-auto flex-none rounded-[26px]"
           />
         )}
+        {project.video?.phone && <ProjectVideo name={project.name} video={project.video} />}
       </div>
-      {project.video && <ProjectVideo name={project.name} video={project.video} />}
+      {project.video && !project.video.phone && <ProjectVideo name={project.name} video={project.video} />}
       {children}
     </article>
   );

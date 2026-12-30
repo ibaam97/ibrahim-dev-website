@@ -20,7 +20,14 @@ export type Project = {
   /** Optional screenshot in /public. Adding one is a one-line change. */
   image?: { src: string; alt: string };
   /** Optional silent demo, with its files in /public. The description is read out by screen readers. */
-  video?: { src: string; poster: string; caption: string; description: string };
+  video?: {
+    src: string;
+    poster: string;
+    caption: string;
+    description: string;
+    /** Only for phone recordings: their size in pixels. They sit beside the text, at phone width. */
+    phone?: { width: number; height: number };
+  };
 };
 
 export const projects: Project[] = [
@@ -30,6 +37,15 @@ export const projects: Project[] = [
     detail: "Diagnosis, maintenance reminders and a garage finder, with an LLM safety judge and an eval harness.",
     tech: "React Native, FastAPI, PostgreSQL, Claude",
     repo: "github.com/ibaam97/cariq",
+    video: {
+      src: "/cariq-demo.mp4",
+      poster: "/cariq-demo.jpg",
+      phone: { width: 804, height: 1748 },
+      caption:
+        "A real answer, with the wait sped up. Recorded in the iOS simulator, with garage details blurred. No sound.",
+      description:
+        "The video starts a diagnosis for a 2018 Toyota Corolla. The driver types that it is slow to start on cold mornings and the engine turns over slowly. The app asks how old the battery is, and the driver says about five years and never changed. The result is a weak or failing battery, with 82% confidence. It explains why, lists two other possible causes, and estimates €80 to €130 for a do-it-yourself repair or €100 to €170 at a garage. The driver then taps Find a garage and sees a list of nearby garages, with their details blurred.",
+    },
   },
   {
     name: "CarIQ Lite",
@@ -52,6 +68,14 @@ export const projects: Project[] = [
     detail: "Eight instruments, with on-device pitch detection.",
     tech: "React Native, Expo",
     repo: "github.com/ibaam97/guitar-tuner",
+    video: {
+      src: "/guitar-tuner-demo.mp4",
+      poster: "/guitar-tuner-demo.jpg",
+      phone: { width: 720, height: 1566 },
+      caption: "Recorded in the iOS simulator with generated guitar notes.",
+      description:
+        "The video tunes a guitar in standard tuning. The low E string starts flat and is brought up until the app says it is in tune. The A string comes down from sharp and the D string comes up from flat, and then G, B and high E are all in tune. The video then moves to a practice session, playing down the A minor pentatonic scale from C5 to A2. Each note lights up on a fretboard as it is played, and the app marks it as in range.",
+    },
   },
 ];
 
