@@ -42,9 +42,9 @@ export const projects: Project[] = [
       poster: "/cariq-demo.jpg",
       phone: { width: 804, height: 1748 },
       caption:
-        "A real answer, with the wait sped up. Recorded in the iOS simulator, with garage details blurred. No sound.",
+        "A real answer, with the wait sped up. Recorded in the iOS simulator. No sound.",
       description:
-        "The video starts a diagnosis for a 2018 Toyota Corolla. The driver types that it is slow to start on cold mornings and the engine turns over slowly. The app asks how old the battery is, and the driver says about five years and never changed. The result is a weak or failing battery, with 82% confidence. It explains why, lists two other possible causes, and estimates €80 to €130 for a do-it-yourself repair or €100 to €170 at a garage. The driver then taps Find a garage and sees a list of nearby garages, with their details blurred.",
+        "The video starts a diagnosis for a 2018 Toyota Corolla. The driver types that it is slow to start on cold mornings and the engine turns over slowly. The app asks how old the battery is, and the driver says about five years and never changed. The result is a weak or failing battery, with 82% confidence. It explains why, lists two other possible causes, and estimates €80 to €130 for a do-it-yourself repair or €100 to €170 at a garage.",
     },
   },
   {
