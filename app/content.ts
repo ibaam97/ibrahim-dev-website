@@ -164,7 +164,7 @@ export const experience: Entry[] = [
     description: "I built a customer onboarding website and the mobile app for a payments provider.",
   },
   {
-    when: "2017 to 2020",
+    when: "2019 to 2020",
     title: "Digital Quest",
     place: "Web Developer (internship)",
     description:
