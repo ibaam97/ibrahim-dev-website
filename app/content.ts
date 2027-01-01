@@ -48,6 +48,13 @@ export const projects: Project[] = [
     },
   },
   {
+    name: "Fret",
+    lead: "An AI pet I built to live on this site.",
+    detail: "He learns riffs from visitors, and Claude acts as his guitar teacher.",
+    tech: "TypeScript, Web Components, Cloudflare Workers, D1, Claude",
+    repo: "github.com/ibaam97/fret",
+  },
+  {
     name: "CarIQ Lite",
     lead: "A LangGraph agent that answers from your car's manual and photos.",
     detail: "Runs on AWS, with the infrastructure written in Terraform.",
