@@ -8,6 +8,7 @@ export const tagline = "Full-stack engineer in Dublin, building web, mobile and 
 export const links = [
   { label: "GitHub", href: "https://github.com/ibaam97" },
   { label: "LinkedIn", href: "https://linkedin.com/in/ibrahimayodeji-dev" },
+  { label: "CV", href: "/ibrahim-ayodeji-cv.pdf" },
   { label: "ibrahimayodeji15@gmail.com", href: "mailto:ibrahimayodeji15@gmail.com" },
 ];
 
