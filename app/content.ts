@@ -158,7 +158,7 @@ export const experience: Entry[] = [
   {
     when: "2017 to 2020",
     title: "Digital Quest",
-    place: "Web Developer",
+    place: "Web Developer (internship)",
     description:
       "I developed a healthcare platform for hospitals to record diagnoses and treatment, and interface components for client websites.",
   },
